@@ -4,9 +4,9 @@
   "description": "Search service for AstraSearch engine",
   "main": "dist/server.js",
   "scripts": {
-    "build": "tsc",
-    "dev": "ts-node-dev --respawn --transpile-only src/server.ts",
-    "start": "node dist/server.js",
+    "build": "node init && tsc",
+    "dev": "node init && ts-node-dev --respawn --transpile-only src/server.ts",
+    "start": "node init && node dist/server.js",
     "clean": "rimraf dist"
   },
   "dependencies": {
