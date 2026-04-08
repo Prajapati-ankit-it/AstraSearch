@@ -10,6 +10,8 @@ from pipeline.ingestion.stackoverflow_reader import StackOverflowReader
 from pipeline.indexing.build_index import IndexBuilder
 from pipeline.indexing.index_writer import IndexWriter
 
+import utils.transport
+import utils.session
 logger = logging.getLogger(__name__)
 
 
